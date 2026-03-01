@@ -1,0 +1,73 @@
+{
+  "campaign_name": "5-Day Instagram",
+  "objective": "Awareness",
+  "target_audience": "Young Photographers,25-35,Newly married couple",
+  "duration": {
+    "start_date": "2026-01-25",
+    "end_date": "2026-01-29",
+    "total_days": 5
+  },
+  "key_messages": [],
+  "call_to_action": "Visit our Website",
+  "content_schedule": {
+    "day_1": {
+      "day_number": 1,
+      "date": "2026-01-25",
+      "posts_count": 1,
+      "content_types": [
+        "post"
+      ],
+      "post_format": "square",
+      "include_images": "mixed",
+      "topics": [
+        "Level Up Your Event Photography"
+      ],
+      "scheduled": true,
+      "generated": false
+    },
+    "day_2": {
+      "day_number": 2,
+      "date": "2026-01-26",
+      "posts_count": 0,
+      "content_types": [],
+      "post_format": null,
+      "include_images": "no",
+      "topics": [],
+      "scheduled": false,
+      "generated": false
+    },
+    "day_3": {
+      "day_number": 3,
+      "date": "2026-01-27",
+      "posts_count": 0,
+      "content_types": [],
+      "post_format": null,
+      "include_images": "no",
+      "topics": [],
+      "scheduled": false,
+      "generated": false
+    },
+    "day_4": {
+      "day_number": 4,
+      "date": "2026-01-28",
+      "posts_count": 0,
+      "content_types": [],
+      "post_format": null,
+      "include_images": "no",
+      "topics": [],
+      "scheduled": false,
+      "generated": false
+    },
+    "day_5": {
+      "day_number": 5,
+      "date": "2026-01-29",
+      "posts_count": 0,
+      "content_types": [],
+      "post_format": null,
+      "include_images": "no",
+      "topics": [],
+      "scheduled": false,
+      "generated": false
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "brand_name": "TheEventGallery",
+  "description": "TheEventGallery.ai is a next-generation platform that transforms the way photos are shared at weddings and events. Built for photographers, event planners, and families, it simplifies the entire journey—from uploading thousands of images to delivering them instantly through a single QR code. Using advanced face-match technology and smart album organization, every guest can find their own photos in seconds, without searching, scrolling, or asking repeatedly. Event hosts get clean albums, photographers save hours of manual work, and guests enjoy seamless access to their memories. Secure, fast, and beautifully designed, TheEventGallery.ai brings modern efficiency to traditional event photography.",
+  "website_url": "https://theeventgallery.in/",
+  "logo_path": "brands\\theeventgallery\\logo.png",
+  "logo_analysis": {
+    "width": 500,
+    "height": 500,
+    "format": "PNG",
+    "mode": "RGBA",
+    "colors": {
+      "primary": "#ffffff",
+      "secondary": "#966fd6"
+    },
+    "aspect_ratio": 1.0,
+    "style": "photographic"
+  },
+  "website_analysis": {
+    "url": "https://theeventgallery.in/",
+    "title": "The Event Gallery - Share Event Photos with One Link | AI-Powered Photo Sharing Platform",
+    "description": "Collect, organize, and share event photos with one link. Perfect for photographers, event hosts, and corporates. Guests find their photos instantly with AI face recognition—no app download required. Free trial available.",
+    "keywords": [
+      "event photo sharing",
+      "photo gallery",
+      "event photography",
+      "wedding photos",
+      "corporate events",
+      "photo sharing platform",
+      "AI photo recognition",
+      "face recognition",
+      "event management",
+      "photo collection",
+      "digital photo gallery",
+      "event memories",
+      "photo sharing app",
+      "India event photography",
+      "photographer tools",
+      "event host solutions",
+      "WhatsApp photo bot",
+      "digital invitations",
+      "QR code photo sharing",
+      "TheEventGallery app",
+      "Google Play",
+      "mobile app",
+      "Android app",
+      "event photo app",
+      "photo sharing app India"
+    ],
+    "colors": [
+      "#E91E63",
+      "#E91E63"
+    ],
+    "main_content": "create photos the urgency is to share photos with the guests and to make the event more memorable"
+  },
+  "brand_colors": {
+    "primary": "#ffffff",
+    "secondary": "#966fd6"
+  },
+  "brand_tone": "modern",
+  "brand_values": [
+    "event photo sharing",
+    "photo gallery",
+    "event photography",
+    "wedding photos",
+    "corporate events"
+  ],
+  "brand_values_text": "create photos the urgency is to share photos with the guests and to make the event more memorable",
+  "target_audience": ["young photographers", "25-35 years old", "newly married couple","event planners","corporate events","guests","families"],
+  "features": [
+    "One QR sharing (no WhatsApp chaos)",
+    "50,000+ photos support", 
+    "Organised albums",
+    "Client dashboard",
+    "Studio logo branding",
+    "Zip download",
+    "Automatic gallery link",
+    "Guest-wise filtering",
+    "Ads-on gallery for earning",
+    "Quick support" ],
+  "post_count": 10
+}
